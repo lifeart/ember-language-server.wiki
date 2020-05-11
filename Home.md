@@ -13,3 +13,6 @@ Welcome to the ember-language-server wiki!
 
 ## How to debug?
 
+1. Open VS Code console
+1. Find `OUTPUT` tab `(`_[PROBLEMS]_ **[OUTPUT]** _[DEBUG CONSOLE]_ _[TERMINAL]_`)`
+1. Select `Unstable Ember Language Server` in right dropdown.
