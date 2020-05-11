@@ -1,3 +1,5 @@
+[RFC issue](https://github.com/lifeart/els-component-extraction-addon/issues/4)
+
 ## Addon API interface
 
 ```ts
